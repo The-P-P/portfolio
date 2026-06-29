@@ -1,0 +1,47 @@
+{
+  "nav": {
+    "about": "Sobre",
+    "skills": "Habilidades",
+    "projects": "Projetos",
+    "education": "Formação"
+  },
+  "hero": {
+    "greeting": "Olá, eu sou",
+    "title": "Analista de Dados",
+    "subtitle": "Transformo dados em insights acionáveis através de análise estatística, machine learning e visualizações interativas.",
+    "viewProjects": "Ver projetos",
+    "downloadResume": "Baixar currículo"
+  },
+  "about": {
+    "title": "Sobre mim",
+    "subtitle": "Conheça minha trajetória"
+  },
+  "skills": {
+    "title": "Habilidades",
+    "subtitle": "Tecnologias e ferramentas que utilizo"
+  },
+  "projects": {
+    "title": "Projetos",
+    "subtitle": "Cases e soluções de dados",
+    "viewCase": "Ver case study",
+    "backToHome": "Voltar ao início",
+    "previous": "Projeto anterior",
+    "next": "Próximo projeto",
+    "context": "Contexto",
+    "approach": "Abordagem",
+    "results": "Resultados",
+    "gallery": "Galeria",
+    "links": "Links"
+  },
+  "education": {
+    "title": "Formação",
+    "subtitle": "Minha jornada acadêmica"
+  },
+  "footer": {
+    "rights": "Todos os direitos reservados."
+  },
+  "metadata": {
+    "title": "Portfólio | Analista de Dados",
+    "description": "Portfólio de analista e cientista de dados. Projetos em machine learning, dashboards e pipelines de dados."
+  }
+}

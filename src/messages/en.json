@@ -1,0 +1,47 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "education": "Education"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "title": "Data Analyst",
+    "subtitle": "I transform data into actionable insights through statistical analysis, machine learning, and interactive visualizations.",
+    "viewProjects": "View projects",
+    "downloadResume": "Download resume"
+  },
+  "about": {
+    "title": "About me",
+    "subtitle": "Get to know my journey"
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "Technologies and tools I use"
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Data cases and solutions",
+    "viewCase": "View case study",
+    "backToHome": "Back to home",
+    "previous": "Previous project",
+    "next": "Next project",
+    "context": "Context",
+    "approach": "Approach",
+    "results": "Results",
+    "gallery": "Gallery",
+    "links": "Links"
+  },
+  "education": {
+    "title": "Education",
+    "subtitle": "My academic journey"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "metadata": {
+    "title": "Portfolio | Data Analyst",
+    "description": "Data analyst and data scientist portfolio. Projects in machine learning, dashboards, and data pipelines."
+  }
+}
